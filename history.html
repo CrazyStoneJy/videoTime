@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日观看统计</title>
+  <link rel="stylesheet" href="history.css">
+</head>
+<body>
+  <main>
+    <header><p>VIDEO TRACKER</p><h1>每日观看统计</h1><div>按本地日期统计实际播放时间</div></header>
+    <section class="summary" aria-label="观看汇总">
+      <article>今日观看<strong id="today">0 分钟</strong></article>
+      <article>累计观看<strong id="all">0 分钟</strong></article>
+    </section>
+    <section class="panel">
+      <div class="toolbar"><h2>观看趋势</h2><label>时间范围 <select id="range"><option value="7">近 7 天</option><option value="30" selected>近 30 天</option><option value="90">近 90 天</option></select></label></div>
+      <svg id="chart" viewBox="0 0 800 280" role="img" aria-label="每日观看分钟数折线图"></svg>
+      <p id="period"></p>
+    </section>
+    <section class="panel"><h2>各站点观看时长</h2><p id="site-note">按所选时间范围汇总</p><div id="sites"></div></section>
+    <section class="panel"><h2>每日明细</h2><table><thead><tr><th>日期</th><th>观看时长</th></tr></thead><tbody id="rows"></tbody></table></section>
+  </main>
+  <script src="history.js"></script>
+</body>
+</html>

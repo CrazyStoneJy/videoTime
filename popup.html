@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>视频时长统计</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">VIDEO TRACKER</p><h1>视频时长统计</h1></div><button id="refresh" aria-label="刷新">↻</button></header>
+    <section class="summary" aria-label="统计汇总">
+      <div><span>检测视频</span><strong id="count">0</strong></div>
+      <div><span>实际观看</span><strong id="watched">0 秒</strong></div>
+    </section>
+    <button id="history" class="history-button" type="button">查看每日观看统计 →</button>
+    <section class="videos"><div class="section-title"><h2>所有标签页视频</h2><span id="status">实时更新</span></div><div id="list" class="list"></div></section>
+    <footer>实际观看按播放经过的时间累计，倍速播放按实际耗时计算。</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

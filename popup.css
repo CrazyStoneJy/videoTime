@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { width: 380px; margin: 0; background: #f5f7fa; color: #172033; font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { padding: 20px; }
+header, .section-title { display: flex; align-items: center; justify-content: space-between; }
+header { margin-bottom: 17px; }
+.eyebrow { margin: 0 0 3px; color: #69768c; font-size: 10px; font-weight: 700; letter-spacing: .13em; }
+h1 { margin: 0; font-size: 20px; letter-spacing: -.03em; }
+button { width: 32px; height: 32px; border: 1px solid #dfe4ec; border-radius: 9px; background: white; color: #38445a; font-size: 20px; cursor: pointer; }
+.summary { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.summary div { padding: 12px; border: 1px solid #e7ebf1; border-radius: 11px; background: white; }
+.summary span { display: block; color: #768196; font-size: 11px; }
+.summary strong { display: block; margin-top: 5px; font-size: 18px; letter-spacing: -.03em; }
+.videos { margin-top: 21px; }
+h2 { margin: 0; font-size: 13px; }
+.section-title span { color: #8490a3; font-size: 10px; }
+.list { max-height: 300px; overflow-y: auto; margin-top: 9px; }
+.card, .empty { padding: 12px; border: 1px solid #e7ebf1; border-radius: 10px; background: white; }
+.card + .card { margin-top: 7px; }
+.card-title { overflow: hidden; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
+.meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 5px; color: #748096; font-size: 11px; }
+.track { height: 4px; margin-top: 9px; overflow: hidden; border-radius: 4px; background: #edf0f5; }
+.track i { display: block; height: 100%; border-radius: inherit; background: #4d78ec; }
+.empty { color: #758196; text-align: center; padding: 24px 12px; }
+footer { margin-top: 13px; color: #8a95a7; font-size: 10px; }
+.history-button { width: 100%; height: auto; margin-top: 12px; padding: 9px; color: #365dc8; font-size: 13px; font-weight: 600; }
